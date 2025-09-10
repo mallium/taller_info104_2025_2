@@ -1,0 +1,41 @@
+body{
+    background-color : #FFFFF0;
+    font-size: 24px;
+}
+
+h1{
+    font-size: 2.7em;
+}
+div{
+    margin: 10px;
+}
+.caja-nombre{
+    text-align: left;
+    display: flex;
+    flex-direction: row;
+    /*border: 1px solid #FF0000;*/
+}
+.nombre-cabecera{
+    flex: 1;
+    padding: 20px;
+    background-color : #FFFFC0;
+    text-align: center;
+}
+.nombre-amigo{
+    flex: 8;
+    padding: 20px;
+    font-size: 1.5em;
+    background-color : #FFFFC0;
+}
+.likes-amigo{
+    flex : 2;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-size: 1.5em;
+    background-color : #FFFFC0;
+    display: flex;
+    flex-direction: row;
+}
+.likes-amigo button{
+    font-size: 0.8em;
+}

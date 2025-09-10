@@ -1,0 +1,10 @@
+{
+  "titulo": "Lista de nombres antigüos",
+  "amigos": [
+    { "nombre": "Porfirio" },
+    { "nombre": "Sofanor" },
+    { "nombre": "Florencio" },
+    { "nombre": "Mina" },
+    { "nombre": "Brígida" }
+  ]
+}
