@@ -32,7 +32,9 @@ export default function Page() {
           // uso de useState
         }
         <div>{contador}</div>
-        <button onClick={funcionAprietame}>Cliqueame!</button>
+        <button onClick={funcionAprietame} className="boton1">
+          Cliqueame!
+        </button>
         <div>
           {data.amigos.map((amigo, i) => (
             <CajaNombre key={i} datosNombre={amigo} indice={i}></CajaNombre>
